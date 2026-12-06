@@ -21,6 +21,10 @@
 - **Prekrytia a hry** – cieľ, top dar, posledné udalosti, chat, subathon časovač, **koleso šťastia**, rebríček.
 - **Diváci a body** – levely, rebríček, chatbot s príkazmi a časovanými správami.
 - **Štúdio namiesto OBS** – scény, zdroje, filtre, chroma key, mixér, **režim štúdia** (pripravíš a prepneš), vysielanie **naraz na viac platforiem** na šírku aj na výšku, nahrávanie, replay, klávesové skratky aj počas hry.
+- **AI bez zeleného plátna** – rozmazanie, odstránenie alebo výmena pozadia za obrázok, zjemnenie pleti, AI potlačenie šumu mikrofónu. Všetko beží v počítači.
+- **Zvuk po aplikáciách** – hra, Spotify či prehliadač, každý s vlastnou hlasitosťou.
+- **Efekty a vzhľad** – konfety, srdiečka, sneh, ohňostroj na dar, animované nálepky, neónové rámy, neónový/obrysový/bežiaci text, prechody.
+- **Top darcovia s profilovkou** a **posledný dar v kruhu** ako prekrytie.
 - **Kódovanie grafickou kartou** – NVIDIA, AMD aj Intel, automaticky; procesor ostane hre.
 - **Postavička namiesto kamery (VTuber)** – 3D model VRM (VRoid, VTuber, VRChat cez VRM) sa hýbe podľa tvojej tváre z webkamery, alebo 2D postavička; na dar zatancuje. Všetko beží v počítači.
 - **Virtuálna kamera** – „LiveNastroj Kamera“ do Discordu, Zoomu, Teams či prehliadača.
@@ -51,4 +55,4 @@ TikTok nemá verejné API na dary, LIVE sa číta neoficiálne (knižnica tiktok
 **English:** Free alerts, overlays, mini-games and a full OBS-free studio (GPU encoding, multistream, VTuber avatar with face tracking, virtual camera, soundboard) for TikTok, Twitch, YouTube and Kick. No sign-up, no limits. [Download for Windows](https://github.com/havetkin-cyber/live-nastroj-vydania/releases/latest/download/LiveNastroj.exe).
 
 
-Tretie strany: softcam (MIT), MediaPipe (Apache-2.0), three.js a three-vrm (MIT), FFmpeg (LGPL/GPL).
+Tretie strany: softcam (MIT), MediaPipe (Apache-2.0), RNNoise (BSD) cez web-noise-suppressor (MIT), three.js a three-vrm (MIT), FFmpeg (LGPL/GPL).

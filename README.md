@@ -41,7 +41,7 @@
 ![Štúdio](obrazky/studio.png)
 
 ## Prechod z iného nástroja
-Ak už používaš TikFinity, LiveNástroj vie čítať aj z neho (Platformy → TikTok → Cez TikFinity) – môžeš prejsť postupne.
+Ak už používaš **TikFinity** alebo **TikControl**, LiveNástroj vie čítať aj z nich (Platformy → TikTok → Cez TikFinity / Cez TikControl). TikControl nájde sám, prípadne cez webhook – môžeš prejsť postupne.
 
 ## Poznámka
 TikTok nemá verejné API na dary, LIVE sa číta neoficiálne (knižnica tiktok-live-connector, podpis Euler Stream). Ak TikTok niečo zmení, LiveNástroj sa sám aktualizuje, keď vyjde oprava.
